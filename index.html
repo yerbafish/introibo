@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl" data-skin="hours">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5EFDD">
+<title>Introibo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;1,300&family=Crimson+Pro:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.dnav{display:flex;gap:8px;align-items:center;justify-content:center;margin-bottom:6px;flex-wrap:wrap}
+.dnav button,.dnav input{font-family:var(--font-ui);font-size:14px;font-weight:600;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px}
+.rl{color:var(--rubric);font-style:italic}.rv{color:var(--rubric);font-weight:600}
+.rob{font-family:var(--font-ui);font-size:9px;color:var(--muted,#8a8a8a);opacity:.55;margin-left:4px;vertical-align:super;letter-spacing:.04em;font-style:normal}
+.mhead{font-family:var(--font-display);text-align:center;margin:26px 0 4px;color:var(--rubric)}
+.src{font-family:var(--font-ui);font-size:12px;color:var(--ink-soft);margin:2px 0 8px}
+.aff{margin:10px 0;padding:10px 12px;border-left:3px solid var(--gold)}
+.aff b{font-family:var(--font-ui);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.empty{padding:20px 0;color:var(--ink-soft)}
+#tab-rozwazanie .card{padding:20px 28px}
+#tab-rozwazanie:not([hidden]),#tab-dzien:not([hidden]){display:block!important;column-count:auto!important}
+.calgrid{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:768px){.calgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}}
+.kol-violet{color:#6b3fa0}.kol-white{color:#111}:root[data-skin="night"] .kol-white{color:#eee}.kol-red{color:#b3262a}.kol-green{color:#2f7a3d}.kol-rose{color:#c2527a}.kol-black{color:#000;text-shadow:0 0 0 #000}
+:root[data-skin="night"] .kol-violet{color:#b79be0}:root[data-skin="night"] .kol-red{color:#e5867f}:root[data-skin="night"] .kol-green{color:#7fcf8f}:root[data-skin="night"] .kol-black{color:#ddd}
+.brand-name{display:flex!important;align-items:flex-end;gap:2px}
+.brand-name .ini{position:relative;display:inline-flex;align-items:center;justify-content:center;width:58px;height:62px;margin-right:4px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:54px;line-height:1;color:#E8C46A;background:linear-gradient(160deg,#1B3280,#14275F 60%,#0E1C47);border:2px solid #C9A24A;border-radius:3px;box-shadow:inset 0 0 0 3px #14275F,inset 0 0 0 4px #C9A24A99;text-shadow:0 1px 0 #7A5B14,0 0 6px #C9A24A55}
+.brand-name .ini::before,.brand-name .ini::after{content:'✦';position:absolute;font-size:9px;color:#C9A24A;line-height:1}
+.brand-name .ini::before{top:5px;left:6px}.brand-name .ini::after{bottom:5px;right:6px}
+.brand-name .rest{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-style:italic;font-size:34px;letter-spacing:.02em;line-height:1;padding-bottom:6px;color:var(--ink)}
+.brand-motto{display:block;margin:8px 0 0;font-family:var(--font-display);font-style:italic;font-size:15px;color:var(--gold);letter-spacing:.04em}
+:root[data-skin="night"] .brand-name .rest{color:#F1DFA6}
+.prop{display:block!important}
+.row{margin:0 0 10px}
+.row .cell p{margin:0 0 6px}
+.row .cell.pl p.pl{border-left:0;padding-left:0;font-style:normal;color:var(--ink-soft)}
+.b{font-weight:700;font-style:normal!important;color:var(--ink)!important}
+.row.note{margin:6px 0 12px}
+@media (min-width:768px){
+ .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px}
+ .row.one{grid-template-columns:minmax(0,1fr)}
+ .row .cell.pl{border-left:2px solid var(--line);padding-left:24px}
+ .row.one .cell.pl{border-left:0;padding-left:0}
+}
+@media (max-width:767px){
+ .row .cell.pl{border-left:2px solid var(--line);padding-left:12px;margin-top:2px}
+ .row.one .cell.pl{border-left:0;padding-left:0}
+}
+main[data-lang="la"] .row{display:block}main[data-lang="la"] .cell.pl,main[data-lang="la"] .row.one{display:none}
+main[data-lang="pl"] .row{display:block}main[data-lang="pl"] .cell.la,main[data-lang="pl"] .empty-cell{display:none}
+main[data-lang="pl"] .row .cell.pl,main[data-lang="la"] .row .cell.la{border-left:0;padding-left:0}
+
+.brand-name .ini{background:none!important;border:0!important;box-shadow:none!important;text-shadow:none!important;width:64px!important;height:72px!important;font-size:0!important}
+.brand-name .ini::before,.brand-name .ini::after{content:none!important}
+.chpt{margin:0;padding:20px 0 4px;border-top:1px solid var(--line)}
+.chpt:first-of-type{border-top:0;padding-top:4px}
+.chpt h4{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-family:var(--font-display);font-weight:600;font-size:.92em;letter-spacing:.16em;text-transform:uppercase;color:var(--rubric)}
+.chpt h4::before,.chpt h4::after{content:'';height:1px;background:var(--rubric);opacity:.55}
+.chpt h4::before{flex:0 0 26px}.chpt h4::after{flex:1}
+.chpt p{margin:0 0 6px;line-height:1.75}
+.chpt p::first-letter{float:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:3.3em;line-height:.8;padding:6px 9px 0 0;color:var(--rubric)}
+.chpt .lead{font-variant:small-caps;letter-spacing:.04em;font-weight:600}
+.chwn{margin:26px 0 14px;padding:16px 20px 12px;border:1px solid var(--rubric);border-radius:3px;box-shadow:inset 0 0 0 3px transparent,inset 0 0 0 4px var(--line);background:rgba(127,127,127,.05)}
+.chwn h4{margin:0 0 6px;text-align:center;font-family:var(--font-display);font-weight:600;font-size:.92em;letter-spacing:.2em;text-transform:uppercase;color:var(--rubric)}
+.chwn p{margin:0;font-style:italic;line-height:1.7}
+.chwn p::first-letter{all:unset}
+.srcs{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;opacity:.7}.srcs h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}.srcs p{margin:0 0 6px}.chtitle{text-align:center;margin:4px 0 16px}.chtitle h3{font-size:1.15em;line-height:1.35;margin:0 0 4px}.chtitle p{margin:0;opacity:.7;font-style:italic}</style>
+</head>
+<body data-v="1962">
+<div class="app">
+<aside class="rail">
+  <div class="brand"><span class="brand-name" aria-label="Introibo"><span class="ini" aria-hidden="true"><svg viewBox="0 0 64 72" width="100%" height="100%" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D98A"/><stop offset=".5" stop-color="#D4AA4A"/><stop offset="1" stop-color="#8A6A1E"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F3A94"/><stop offset=".6" stop-color="#14275F"/><stop offset="1" stop-color="#0B1744"/></linearGradient></defs><rect x="1" y="1" width="62" height="70" rx="3" fill="url(#gb)" stroke="#C9A24A" stroke-width="2"/><rect x="5" y="5" width="54" height="62" rx="1.5" fill="none" stroke="#C9A24A" stroke-width=".8"/><g fill="#C9A24A"><circle cx="9" cy="9" r="1.5"/><circle cx="55" cy="9" r="1.5"/><circle cx="9" cy="63" r="1.5"/><circle cx="55" cy="63" r="1.5"/></g><g fill="none" stroke="#C9A24A" stroke-width="1.3" stroke-linecap="round"><path d="M28 28C18 25 11 32 14 40C16.5 46 23.5 44 22 38.500"/><path d="M36 28C46 25 53 32 50 40C47.500 46 40.500 44 42 38.500"/><path d="M28 44C22 50 15 49 12 55"/><path d="M36 44C42 50 49 49 52 55"/></g><g fill="#6E9E58" stroke="#3E6A32" stroke-width=".4"><ellipse cx="14" cy="31" rx="3.200" ry="1.600" transform="rotate(-35 14 31)"/><ellipse cx="50" cy="31" rx="3.200" ry="1.600" transform="rotate(35 50 31)"/><ellipse cx="17" cy="48" rx="3" ry="1.500" transform="rotate(25 17 48)"/><ellipse cx="47" cy="48" rx="3" ry="1.500" transform="rotate(-25 47 48)"/></g><g fill="#B3261E"><circle cx="22" cy="38.500" r="1.700"/><circle cx="42" cy="38.500" r="1.700"/><circle cx="12" cy="55" r="1.500"/><circle cx="52" cy="55" r="1.500"/></g><path d="M21 11H43V16H39.500C37 16 36 17 36 20V52C36 55 37 56 39.500 56H43V61H21V56H24.500C27 56 28 55 28 52V20C28 17 27 16 24.500 16H21Z" fill="url(#gg)" stroke="#6B4F10" stroke-width=".7" stroke-linejoin="round"/><path d="M30.500 19V53M33.500 19V53" stroke="#8A6A1E" stroke-width=".5" opacity=".7"/></svg></span><span class="rest" aria-hidden="true">ntroibo</span></span><span class="brand-motto">ad altare Dei</span><span class="brand-date" id="brandDate"></span></div>
+  <nav class="tabs" aria-label="Sekcje"><div class="wrap" role="tablist">
+    <button type="button" role="tab" data-tab="msza" aria-selected="true">Msza</button>
+    <button type="button" role="tab" data-tab="rozwazanie" aria-selected="false">Rozważanie</button>
+    <button type="button" role="tab" data-tab="dzien" aria-selected="false">Kalendarz</button>
+  </div></nav>
+  <div class="ctl"><span class="ctl-label" id="lbl-v">Rubryki</span>
+    <div class="seg" role="group" aria-labelledby="lbl-v">
+      <button type="button" data-v="da" aria-pressed="false" title="Divino Afflatu, kalendarz i rubryki sprzed 1955">Przed 1955</button>
+      <button type="button" data-v="1962" aria-pressed="true" title="Missale Romanum 1962">1962</button>
+    </div></div>
+  <div class="ctl ctl-lang"><span class="ctl-label" id="lbl-l">Język tekstów</span>
+    <div class="seg" role="group" aria-labelledby="lbl-l">
+      <button type="button" data-l="la" aria-pressed="false">Łacina</button>
+      <button type="button" data-l="both" aria-pressed="true">Obie</button>
+      <button type="button" data-l="pl" aria-pressed="false">Polski</button>
+    </div></div>
+  <div class="ctl"><span class="ctl-label" id="lbl-z">Zakres Mszy</span>
+    <div class="seg" role="group" aria-labelledby="lbl-z">
+      <button type="button" data-s="full" aria-pressed="true" title="Wszystkie części Mszy">Pełna</button>
+      <button type="button" data-s="read" aria-pressed="false" title="Tylko lekcja, graduał i Ewangelia">Czytania</button>
+    </div></div>
+  <div class="ctl"><label class="ctl-label" for="skin">Motyw</label>
+    <select id="skin" class="skin-select">
+      <option value="hours">Liturgia godzin</option><option value="parchment">Pergamin</option>
+      <option value="night">Kaplica nocą</option><option value="day">Kaplica w dzień</option>
+    </select></div>
+  <div class="ctl"><span class="ctl-label" id="lbl-s">Czcionka</span>
+    <div class="seg" role="group" aria-labelledby="lbl-s">
+      <button type="button" id="smaller" aria-label="Mniejsza czcionka">A−</button>
+      <button type="button" id="bigger" aria-label="Większa czcionka">A+</button>
+    </div></div>
+</aside>
+<div class="content">
+<header class="hero"><div class="inner">
+  <div class="dnav"><button type="button" id="prev" aria-label="Poprzedni dzień">‹</button>
+    <input type="date" id="dp" aria-label="Wybierz dzień"><button type="button" id="today">Dziś</button>
+    <button type="button" id="next" aria-label="Następny dzień">›</button></div>
+  <div id="hero"></div>
+</div></header>
+<main id="main" data-lang="both"><div class="inner">
+  <section class="panel" id="tab-msza"><div id="mass"></div></section>
+  <section class="panel" id="tab-rozwazanie" hidden><div id="med"></div></section>
+  <section class="panel" id="tab-dzien" hidden><div id="info"></div></section>
+</div></main>
+</div></div>
+<script src="app.js"></script>
+</body></html>
