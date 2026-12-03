@@ -338,3 +338,7 @@ body[data-v="1962"] [data-only="da"] { display: none !important; }
   #tab-rozwazanie:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
 }
 .applic { border-left: 3px solid var(--gold); padding: 6px 12px; background: var(--paper-2); border-radius: 0 8px 8px 0; font-size: .96em; margin: 10px 0; }
+/* motto na całą szerokość napisu Introibo; bez daty pod nim */
+.brand{display:inline-flex;flex-direction:column;align-items:stretch}
+.brand-motto{width:0;min-width:100%;text-align:justify;text-align-last:justify;text-justify:inter-character;margin:10px 0 0;font-size:17px;white-space:nowrap}
+.brand-date,#brandDate{display:none!important}
