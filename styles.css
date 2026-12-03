@@ -342,3 +342,7 @@ body[data-v="1962"] [data-only="da"] { display: none !important; }
 .brand{display:inline-flex;flex-direction:column;align-items:stretch}
 .brand-motto{width:0;min-width:100%;text-align:justify;text-align-last:justify;text-justify:inter-character;margin:10px 0 0;font-size:17px;white-space:nowrap}
 .brand-date,#brandDate{display:none!important}
+
+.chtitle h3 span{display:inline-block}
+.chday{text-align:center}
+@media (max-width:767px){.brand-motto{display:none!important}}

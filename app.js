@@ -113,12 +113,12 @@ function renderInfo(key,m0,h,rank){
   });
 }
 function renderMed(key){
-  var o='<h2>Rozważanie</h2><div class="seg" role="group" aria-label="Metoda" style="margin:0 0 14px"><button type="button" data-m="mw" aria-pressed="'+(st.method==='mw')+'">Modlitwa wewnętrzna</button><button type="button" data-m="ch" aria-pressed="'+(st.method==='ch')+'">Prawdy i powinności chrześcijańskie</button></div>';
+  var o='<h2>Rozważanie</h2><div class="seg" role="group" aria-label="Metoda" style="margin:0 0 14px"><button type="button" data-m="ch" aria-pressed="'+(st.method==='ch')+'">Prawdy i powinności chrześcijańskie</button><button type="button" data-m="mw" aria-pressed="'+(st.method==='mw')+'">Modlitwa wewnętrzna</button></div>';
   if(st.method==='ch'){
-    o+='<div class="chtitle"><h3>Rozważania o prawdach i powinnościach chrześcijańskich, ułożone w rozmyślania na każdy dzień roku</h3><p>bp Richard Challoner, 1759</p></div>';
+    o+='<div class="chtitle"><h3><span>Rozważania o prawdach i powinnościach chrześcijańskich,</span> <span>ułożone w rozmyślania na każdy dzień roku</span></h3><p>bp Richard Challoner, 1759</p></div>';
     var c=CHA&&CHA[key];
     if(c){
-      o+='<div class="card"><h3>'+esc(c.tytul)+'</h3>'+c.punkty.map(function(p,i){var nm=['pierwszy','drugi','trzeci','czwarty','piąty'][i]||String(i+1);var t=esc(p).replace(/^(Rozważ)( najpierw| po wtóre| po trzecie)?/,'<span class="lead">$1$2</span>');return '<section class="chpt"><h4>Punkt '+nm+'</h4><p>'+t+'</p></section>'}).join('')+'<div class="chwn"><h4>Wniosek</h4><p>'+esc(c.wniosek)+'</p></div>';
+      o+='<div class="card"><h3 class="chday">'+esc(c.tytul)+'</h3>'+c.punkty.map(function(p,i){var nm=['pierwszy','drugi','trzeci','czwarty','piąty'][i]||String(i+1);var t=esc(p).replace(/^(Rozważ)( najpierw| po wtóre| po trzecie)?/,'<span class="lead">$1$2</span>');return '<section class="chpt"><h4>Punkt '+nm+'</h4><p>'+t+'</p></section>'}).join('')+'<div class="chwn"><h4>Wniosek</h4><p>'+esc(c.wniosek)+'</p></div>';
     }else o+='<p class="empty">Rozmyślania Challonera są na razie przygotowane na 1–7.12.2026.</p>';
   }else{
     var d=DES&&DES[key];
