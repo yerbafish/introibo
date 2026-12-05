@@ -142,7 +142,7 @@ function setTab(t){
   window.scrollTo(0,0);
 }
 function setV(v){st.v=v;document.body.setAttribute('data-v',v);ls('mszalik-v',v);$$('.seg [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===v?'true':'false')});render()}
-function setS(s){st.scope=s;ls('mszalik-scope',s);$$('[data-s]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-s')===s?'true':'false')});if(st.range)render()}
+function setS(s){st.scope=s;ls('mszalik-scope',s);$$('[data-s]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-s')===s?'true':'false')});if(st.range&&st.date)render()}
 function setL(l){$('#main').setAttribute('data-lang',l);ls('mszalik-l',l);$$('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l?'true':'false')})}
 function applySkin(v){
   document.documentElement.setAttribute('data-skin',v);$('#skin').value=v;
