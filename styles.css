@@ -428,3 +428,10 @@ body[data-tab-on="ksiazki"] .hero,body[data-tab-on="ksiazki"] .ctl-msza{display:
 body.bk-on main{padding-bottom:calc(240px + env(safe-area-inset-bottom))}
 @media (min-width:768px){.bk-bar{bottom:0;left:0;padding:8px 32px 12px}body.bk-on main{padding-bottom:190px}}
 @media (min-width:1024px){.bk-bar{left:250px}}
+.bk-cz{padding:26px 0 10px!important;text-align:center}.bk-cz h3{font-family:var(--font-display);color:var(--rubric);font-size:1.35em}.bk-cz p{margin:4px 0 0;font-style:italic;color:var(--ink-soft);font-size:.94em}
+.bk-rom .bk-n{flex-basis:3.9em}
+.bk-part{text-align:center;margin:0 0 2px;font-style:italic;color:var(--ink-soft)}
+.bk-tem{max-width:680px;margin:0 auto 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper-2);padding:0 16px}
+.bk-tem summary{cursor:pointer;padding:12px 0;font-weight:600}
+.bk-tem h4{margin:12px 0 2px;color:var(--rubric);font-family:var(--font-display);font-size:1.12em}
+.bk-tem ul{list-style:none;margin:0;padding:0}.bk-tem li a{display:block;padding:7px 0}.bk-tem ul:last-child{margin-bottom:12px}
