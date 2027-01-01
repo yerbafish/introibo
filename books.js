@@ -7,7 +7,7 @@ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').repl
 function norm(s){return s.toLowerCase().replace(/[ąćęłńóśźż\u00a0]/g,function(c){return PL[c]})}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 function get(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()})}
-function index(){return BOOKS?Promise.resolve(BOOKS):get('books/index.json?v=20270106').then(function(d){return BOOKS=d})}
+function index(){return BOOKS?Promise.resolve(BOOKS):get('books/index.json?v=20270107').then(function(d){return BOOKS=d})}
 function sec(id,n){var k=id+'/'+n;return CACHE[k]?Promise.resolve(CACHE[k]):get('books/'+k+'.json').then(function(d){return CACHE[k]=d.html})}
 function book(id){return BOOKS.filter(function(b){return b.id===id})[0]}
 function mark(id){try{return JSON.parse(ls('introibo-book-'+id)||'null')}catch(e){return null}}
