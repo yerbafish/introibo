@@ -85,7 +85,7 @@ function render(){
     $('#mass').innerHTML='<h2>Msza dnia</h2>'+o;
     renderMed(key);
     renderInfo(key,m0,h,rank);
-    window.scrollTo(0,0);
+    if(st.tab!=='ksiazki')window.scrollTo(0,0);
   });
 }
 var SAINTS={};
@@ -138,7 +138,9 @@ function go(d){st.date=d;ls('mszalik-date',iso(d));render()}
 function setTab(t){
   st.tab=t;
   $$('[data-tab]').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-tab')===t?'true':'false')});
-  ['msza','rozwazanie','dzien'].forEach(function(x){$('#tab-'+x).hidden=x!==t});
+  ['msza','rozwazanie','dzien','ksiazki'].forEach(function(x){$('#tab-'+x).hidden=x!==t});
+  document.body.setAttribute('data-tab-on',t);
+  if(t!=='ksiazki'&&/^#k/.test(location.hash))history.pushState(null,'',location.pathname+location.search);
   window.scrollTo(0,0);
 }
 function setV(v){st.v=v;document.body.setAttribute('data-v',v);ls('mszalik-v',v);$$('.seg [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===v?'true':'false')});render()}
@@ -150,7 +152,10 @@ function applySkin(v){
   $('meta[name=theme-color]').setAttribute('content',col);ls('mszalik-skin',v);
 }
 var scale=1;function applyScale(){document.documentElement.style.setProperty('--scale',String(scale));ls('mszalik-scale',String(scale))}
-$$('[data-tab]').forEach(function(b){b.addEventListener('click',function(){setTab(b.getAttribute('data-tab'))})});
+$$('[data-tab]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-tab');if(t==='ksiazki'){if(location.hash==='#k')openBooks();else location.hash='#k'}else setTab(t)})});
+// Książki mają własne adresy (#k/...), żeby działał przycisk „wstecz”
+function openBooks(){if(/^#k(\/|$)/.test(location.hash)){setTab('ksiazki');window.IntroiboBooks.route()}else if(st.tab==='ksiazki')setTab('msza')}
+window.addEventListener('hashchange',openBooks);window.addEventListener('popstate',function(){if(!/^#k/.test(location.hash))openBooks()});
 $$('.seg [data-v]').forEach(function(b){b.addEventListener('click',function(){setV(b.getAttribute('data-v'))})});
 $$('[data-s]').forEach(function(b){b.addEventListener('click',function(){setS(b.getAttribute('data-s'))})});
 $$('[data-l]').forEach(function(b){b.addEventListener('click',function(){setL(b.getAttribute('data-l'))})});
@@ -177,4 +182,5 @@ Promise.all([getJSON('data/range.json'),getJSON('med/desurmont.json').catch(func
   $('#dp').min=st.range.first;$('#dp').max=st.range.last;
   go(clamp(new Date()));
 });
+openBooks();
 })();

@@ -1,0 +1,632 @@
+[
+ {
+  "id": "ogrod-duszy",
+  "tytul": "Ogród duszy",
+  "autor": "bp Richard Challoner",
+  "opis": "Angielski modlitewnik katolicki według wydania z 1755 r.: modlitwy na każdą porę dnia, Msza i nieszpory, rozmyślania, spowiedź i komunia, litanie, modlitwy za chorych i zmarłych.",
+  "nota": "Oryginał w domenie publicznej. Tłumaczenie AI. Cytaty biblijne według Biblii Wujka (1923).",
+  "sekcje": [
+   {
+    "t": "O tym wydaniu",
+    "s": []
+   },
+   {
+    "t": "W co chrześcijanin ma wierzyć i co czynić",
+    "s": [
+     [
+      "h1",
+      "Rozdział I. W co musi wierzyć każdy chrześcijanin"
+     ],
+     [
+      "h2",
+      "Rozdział II. Co musi czynić każdy chrześcijanin, by osiągnąć życie wieczne"
+     ]
+    ]
+   },
+   {
+    "t": "Nauki z Ewangelii do rozważania w wolnej chwili przez każdą chrześcijańską duszę",
+    "s": []
+   },
+   {
+    "t": "Tablice świąt i postów",
+    "s": [
+     [
+      "h3",
+      "Tablica wszystkich świąt i postów zachowywanych przez katolików w Anglii"
+     ],
+     [
+      "h5",
+      "Tablica dni postu i wstrzemięźliwości"
+     ]
+    ]
+   },
+   {
+    "t": "Modlitwy poranne i Anioł Pański",
+    "s": [
+     [
+      "h9",
+      "Ćwiczenie poranne"
+     ],
+     [
+      "h14",
+      "Modlitwa poranna zawierająca akty uwielbienia, dziękczynienia, żalu itd., którą warto odmawiać każdego ranka"
+     ],
+     [
+      "h15",
+      "Akty wiary, nadziei i miłości, odpowiednie rano i o każdej innej porze dnia"
+     ],
+     [
+      "h19",
+      "Anioł Pański"
+     ]
+    ]
+   },
+   {
+    "t": "O rozmyślaniu i dziesięć medytacji świętego Franciszka Salezego",
+    "s": [
+     [
+      "h20",
+      "Jak rano rozmyślać, czyli modlić się modlitwą myślną"
+     ],
+     [
+      "h21",
+      "Dziesięć medytacji z pierwszej części „Wprowadzenia do życia pobożnego” świętego Franciszka Salezego"
+     ],
+     [
+      "h22",
+      "Medytacja 1. O naszym stworzeniu"
+     ],
+     [
+      "h26",
+      "Medytacja 2. O celu, dla którego zostaliśmy stworzeni"
+     ],
+     [
+      "h30",
+      "Medytacja 3. O dobrodziejstwach Bożych"
+     ],
+     [
+      "h34",
+      "Medytacja 4. O grzechu"
+     ],
+     [
+      "h38",
+      "Medytacja 5. O śmierci"
+     ],
+     [
+      "h42",
+      "Medytacja 6. O sądzie"
+     ],
+     [
+      "h46",
+      "Medytacja 7. O piekle"
+     ],
+     [
+      "h49",
+      "Medytacja 8. O niebie"
+     ],
+     [
+      "h52",
+      "Medytacja 9. Przez wybór nieba"
+     ],
+     [
+      "h55",
+      "Medytacja 10. Przez wybór życia pobożnego"
+     ]
+    ]
+   },
+   {
+    "t": "Czym jest Msza święta i jak jej słuchać",
+    "s": [
+     [
+      "h58",
+      "Rozdział I. Czym jest Msza i w jakim celu się ją ofiaruje"
+     ],
+     [
+      "h59",
+      "Rozdział II. Jak słuchać Mszy"
+     ]
+    ]
+   },
+   {
+    "t": "Modlitwy na kolejne części Mszy",
+    "s": [
+     [
+      "h60",
+      "Modlitwa na początek Mszy"
+     ],
+     [
+      "h61",
+      "Modlitwa przy Confiteor"
+     ],
+     [
+      "h62",
+      "Modlitwa przy introicie"
+     ],
+     [
+      "h63",
+      "Gloria in excelsis"
+     ],
+     [
+      "h64",
+      "Modlitwa przy kolektach"
+     ],
+     [
+      "h65",
+      "W święto świętego"
+     ],
+     [
+      "h66",
+      "Modlitwa przy lekcji"
+     ],
+     [
+      "h67",
+      "Modlitwa przy graduale"
+     ],
+     [
+      "h68",
+      "Modlitwa przy Ewangelii"
+     ],
+     [
+      "h69",
+      "Credo nicejskie"
+     ],
+     [
+      "h70",
+      "Modlitwa przy ofertorium"
+     ],
+     [
+      "h71",
+      "Modlitwa przy lavabo, czyli obmyciu palców"
+     ],
+     [
+      "h72",
+      "Modlitwa, gdy kapłan stoi pochylony na środku ołtarza"
+     ],
+     [
+      "h73",
+      "Modlitwa przy sekretach"
+     ],
+     [
+      "h74",
+      "W święto świętego"
+     ],
+     [
+      "h75",
+      "Prefacja"
+     ],
+     [
+      "h76",
+      "Modlitwa na początku kanonu"
+     ],
+     [
+      "h77",
+      "Modlitwa, gdy kapłan wyciąga ręce nad darami"
+     ],
+     [
+      "h78",
+      "Przy konsekracji"
+     ],
+     [
+      "h79",
+      "Przy podniesieniu"
+     ],
+     [
+      "h80",
+      "Modlitwa po podniesieniu"
+     ],
+     [
+      "h81",
+      "Modlitwa przy Nobis quoque peccatoribus"
+     ],
+     [
+      "h82",
+      "Komunia duchowa"
+     ],
+     [
+      "h83",
+      "Modlitwa po komunii"
+     ],
+     [
+      "h84",
+      "Początek Ewangelii według świętego Jana"
+     ],
+     [
+      "h85",
+      "O szatach, świecach i ołtarzu"
+     ]
+    ]
+   },
+   {
+    "t": "Msza dla nieobecnych, modlitwy i akty cnót",
+    "s": [
+     [
+      "h86",
+      "Jak uczestniczyć we Mszy, gdy nie można na niej być"
+     ],
+     [
+      "h87",
+      "Jak służyć do Mszy"
+     ],
+     [
+      "h88",
+      "Modlitwy na niedziele i święta: hymn Te Deum"
+     ],
+     [
+      "h89",
+      "Benedicite, czyli pieśń trzech młodzieńców (Dn 3)"
+     ],
+     [
+      "h90",
+      "Psalmy uwielbienia, chwały i dziękczynienia"
+     ],
+     [
+      "h98",
+      "Benedictus, czyli pieśń Zachariasza (Łk 1)"
+     ],
+     [
+      "h99",
+      "Akty wiary, nadziei, miłości i żalu, które dobrze jest wzbudzać codziennie"
+     ],
+     [
+      "h105",
+      "Powszechna modlitwa o wszystko, co potrzebne do zbawienia"
+     ]
+    ]
+   },
+   {
+    "t": "Parafraza Modlitwy Pańskiej i Credo św. Atanazego",
+    "s": [
+     [
+      "h106",
+      "Parafraza Modlitwy Pańskiej"
+     ],
+     [
+      "h115",
+      "Symbol, czyli Credo św. Atanazego"
+     ]
+    ]
+   },
+   {
+    "t": "Nieszpory, kompleta i błogosławieństwo Najświętszym Sakramentem",
+    "s": [
+     [
+      "h116",
+      "Nieszpory niedzielne według Brewiarza rzymskiego"
+     ],
+     [
+      "h128",
+      "Kompleta"
+     ],
+     [
+      "h138",
+      "Błogosławieństwo Najświętszym Sakramentem"
+     ],
+     [
+      "h143",
+      "Modlitwy za króla"
+     ]
+    ]
+   },
+   {
+    "t": "Siedem psalmów pokutnych",
+    "s": []
+   },
+   {
+    "t": "Modlitwy wieczorne i rachunek sumienia",
+    "s": [
+     [
+      "h152",
+      "Wieczorne nabożeństwo dla rodzin lub osób prywatnych: Litania do Wszystkich Świętych"
+     ],
+     [
+      "h154",
+      "Rachunek sumienia na każdy wieczór"
+     ],
+     [
+      "h155",
+      "Inne modlitwy wieczorne"
+     ],
+     [
+      "h158",
+      "Przed snem"
+     ]
+    ]
+   },
+   {
+    "t": "O codziennych czynnościach i duchu, w jakim należy je wykonywać",
+    "s": [
+     [
+      "h159",
+      "O pracy i zwykłych zajęciach"
+     ],
+     [
+      "h160",
+      "O posiłkach"
+     ],
+     [
+      "h161",
+      "O rozrywkach"
+     ],
+     [
+      "h162",
+      "O rozmowach"
+     ],
+     [
+      "h163",
+      "O czytaniu dobrych książek i słuchaniu słowa Bożego"
+     ]
+    ]
+   },
+   {
+    "t": "Wezwania do Ducha Świętego, potrzebne cnoty i akty strzeliste",
+    "s": [
+     [
+      "h164",
+      "Wezwania do Ducha Świętego"
+     ],
+     [
+      "h167",
+      "Potrzebne cnoty, które należy ćwiczyć codziennie"
+     ],
+     [
+      "h168",
+      "Westchnienia i akty strzeliste na codzienne czynności"
+     ]
+    ]
+   },
+   {
+    "t": "Zabezpieczenia i środki przeciw grzechom",
+    "s": [
+     [
+      "h169",
+      "Przeciw pysze"
+     ],
+     [
+      "h170",
+      "Przeciw próżnej chwale"
+     ],
+     [
+      "h171",
+      "Przeciw chciwości"
+     ],
+     [
+      "h172",
+      "Przeciw nieczystości"
+     ],
+     [
+      "h173",
+      "Przeciw gniewowi"
+     ],
+     [
+      "h174",
+      "Przeciw niecierpliwości"
+     ],
+     [
+      "h175",
+      "Przeciw obżarstwu i pijaństwu"
+     ],
+     [
+      "h176",
+      "Przeciw zazdrości"
+     ],
+     [
+      "h177",
+      "Przeciw lenistwu"
+     ]
+    ]
+   },
+   {
+    "t": "Nauka i modlitwy do spowiedzi",
+    "s": [
+     [
+      "h178",
+      "Modlitwa o pomoc Bożą do dobrej spowiedzi"
+     ],
+     [
+      "h179",
+      "Rachunek sumienia według dziesięciu przykazań"
+     ],
+     [
+      "h191",
+      "Modlitwa o żal za grzechy"
+     ],
+     [
+      "h192",
+      "Rozważanie przed spowiedzią, by wzbudzić w duszy żal, że obraziła Boga"
+     ],
+     [
+      "h193",
+      "Uczucia i postanowienia"
+     ],
+     [
+      "h194",
+      "Sposób spowiedzi"
+     ],
+     [
+      "h195",
+      "Modlitwa po spowiedzi"
+     ],
+     [
+      "h196",
+      "Oświadczenie zalecane przez świętego Franciszka Salezego"
+     ]
+    ]
+   },
+   {
+    "t": "Nauka i modlitwy do komunii świętej",
+    "s": [
+     [
+      "h197",
+      "Medytacja przed komunią, podzielona na siedem punktów"
+     ],
+     [
+      "h205",
+      "Modlitwa przygotowawcza zawierająca główne akty pobożności przed komunią"
+     ],
+     [
+      "h214",
+      "W czasie komunii"
+     ],
+     [
+      "h215",
+      "Westchnienia po komunii, wzięte z „Raju duszy”"
+     ],
+     [
+      "h216",
+      "Akty pobożności, uwielbienia i dziękczynienia po komunii"
+     ],
+     [
+      "h217",
+      "Ofiarowanie po komunii"
+     ],
+     [
+      "h218",
+      "Prośby po komunii"
+     ]
+    ]
+   },
+   {
+    "t": "Nauka i modlitwy do bierzmowania",
+    "s": [
+     [
+      "h219",
+      "Modlitwy przed bierzmowaniem i po nim"
+     ]
+    ]
+   },
+   {
+    "t": "Dla chorych i przygotowanie na śmierć",
+    "s": [
+     [
+      "h222",
+      "Pouczenia dla chorych"
+     ],
+     [
+      "h223",
+      "Modlitwa do codziennego odmawiania w czasie choroby"
+     ],
+     [
+      "h224",
+      "Krótkie akty najpotrzebniejszych cnót na czas choroby"
+     ],
+     [
+      "h225",
+      "Krótkie ćwiczenie przygotowujące na śmierć, które można odprawiać codziennie"
+     ]
+    ]
+   },
+   {
+    "t": "Modlitwy za zmarłych",
+    "s": [
+     [
+      "h226",
+      "Za wszystkich wiernych zmarłych"
+     ],
+     [
+      "h227",
+      "W dniu śmierci lub pogrzebu"
+     ],
+     [
+      "h228",
+      "Inna"
+     ],
+     [
+      "h229",
+      "W rocznicę śmierci"
+     ],
+     [
+      "h230",
+      "Za niedawno zmarłego"
+     ],
+     [
+      "h231",
+      "Za biskupa lub kapłana"
+     ],
+     [
+      "h232",
+      "Za ojca i matkę"
+     ],
+     [
+      "h233",
+      "Za braci, krewnych i dobroczyńców"
+     ],
+     [
+      "h234",
+      "Za wszystkich spoczywających w kościele lub na cmentarzu"
+     ],
+     [
+      "h235",
+      "Za zmarłego mężczyznę"
+     ],
+     [
+      "h236",
+      "Za zmarłą kobietę"
+     ],
+     [
+      "h237",
+      "Za wielu zmarłych"
+     ]
+    ]
+   },
+   {
+    "t": "Modlitwa, którą może codziennie odmawiać kobieta oczekująca dziecka",
+    "s": []
+   },
+   {
+    "t": "Hymny, litanie i różaniec",
+    "s": [
+     [
+      "h238",
+      "Hymn do naszego Zbawiciela Jezusa, skrócony ze świętego Bernarda (Jesu dulcis memoria)"
+     ],
+     [
+      "h239",
+      "Litania do naszego Pana Jezusa Chrystusa"
+     ],
+     [
+      "h240",
+      "Hymn do Najświętszej Maryi Panny (Ave maris stella)"
+     ],
+     [
+      "h241",
+      "Litania Loretańska do Najświętszej Maryi Panny"
+     ],
+     [
+      "h242",
+      "Piętnaście tajemnic do rozważania przy odmawianiu różańca"
+     ]
+    ]
+   },
+   {
+    "t": "Modlitwy na czas jubileuszu lub innych odpustów",
+    "s": [
+     [
+      "h243",
+      "Modlitwa skruszonego grzesznika o odpuszczenie grzechów"
+     ],
+     [
+      "h244",
+      "Modlitwa za cały Kościół Chrystusa na ziemi i we wszystkich intencjach odpustu"
+     ]
+    ]
+   },
+   {
+    "t": "Psałterz Jezusowy",
+    "s": [
+     [
+      "h245",
+      "Część I"
+     ],
+     [
+      "h251",
+      "Część II"
+     ],
+     [
+      "h257",
+      "Część III"
+     ]
+    ]
+   }
+  ]
+ }
+]

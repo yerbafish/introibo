@@ -83,19 +83,20 @@ main[data-lang="pl"] .row .cell.pl,main[data-lang="la"] .row .cell.la{border-lef
     <button type="button" role="tab" data-tab="msza" aria-selected="true">Msza</button>
     <button type="button" role="tab" data-tab="rozwazanie" aria-selected="false">Rozważanie</button>
     <button type="button" role="tab" data-tab="dzien" aria-selected="false">Kalendarz</button>
+    <button type="button" role="tab" data-tab="ksiazki" aria-selected="false">Książki</button>
   </div></nav>
-  <div class="ctl"><span class="ctl-label" id="lbl-v">Rubryki</span>
+  <div class="ctl ctl-msza"><span class="ctl-label" id="lbl-v">Rubryki</span>
     <div class="seg" role="group" aria-labelledby="lbl-v">
       <button type="button" data-v="da" aria-pressed="false" title="Divino Afflatu, kalendarz i rubryki sprzed 1955">Przed 1955</button>
       <button type="button" data-v="1962" aria-pressed="true" title="Missale Romanum 1962">1962</button>
     </div></div>
-  <div class="ctl ctl-lang"><span class="ctl-label" id="lbl-l">Język tekstów</span>
+  <div class="ctl ctl-lang ctl-msza"><span class="ctl-label" id="lbl-l">Język tekstów</span>
     <div class="seg" role="group" aria-labelledby="lbl-l">
       <button type="button" data-l="la" aria-pressed="false">Łacina</button>
       <button type="button" data-l="both" aria-pressed="true">Obie</button>
       <button type="button" data-l="pl" aria-pressed="false">Polski</button>
     </div></div>
-  <div class="ctl"><span class="ctl-label" id="lbl-z">Zakres Mszy</span>
+  <div class="ctl ctl-msza"><span class="ctl-label" id="lbl-z">Zakres Mszy</span>
     <div class="seg" role="group" aria-labelledby="lbl-z">
       <button type="button" data-s="full" aria-pressed="true" title="Wszystkie części Mszy">Pełna</button>
       <button type="button" data-s="read" aria-pressed="false" title="Tylko lekcja, graduał i Ewangelia">Czytania</button>
@@ -122,7 +123,9 @@ main[data-lang="pl"] .row .cell.pl,main[data-lang="la"] .row .cell.la{border-lef
   <section class="panel" id="tab-msza"><div id="mass"></div></section>
   <section class="panel" id="tab-rozwazanie" hidden><div id="med"></div></section>
   <section class="panel" id="tab-dzien" hidden><div id="info"></div></section>
+  <section class="panel" id="tab-ksiazki" hidden><div id="books"></div></section>
 </div></main>
 </div></div>
+<script src="books.js"></script>
 <script src="app.js"></script>
 </body></html>
