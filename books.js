@@ -113,7 +113,7 @@ var P=(function(){
       seek=at==null?+(ls(key())||0):at;
       a.src='books/'+b.id+'/audio/'+n+'.m4a';a.playbackRate=a.defaultPlaybackRate;
       q('.ti').textContent=num(n)+b.sekcje[n].t;q('.ti').setAttribute('href','#k/'+b.id+'/'+n);q('input').max=len();
-      if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:num(n)+b.sekcje[n].t,artist:b.autor,album:b.tytul,artwork:[{src:new URL('books/'+b.id+'/'+b.okladka,document.baseURI).href,sizes:'600x900',type:'image/jpeg'}]});
+      if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:num(n)+b.sekcje[n].t,artist:b.autor,album:b.tytul,artwork:[{src:new URL('books/'+b.id+'/'+b.okladka,document.baseURI).href,sizes:'800x1200',type:'image/jpeg'}]});
     }else if(at!=null)jump(at);
     bar.hidden=false;document.body.classList.add('bk-on');go();paint();
   }
